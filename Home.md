@@ -6,6 +6,7 @@ scrapy startproject projectname
 # scrapy元素
 items
   定义了爬虫数据结构
+
 `class TutorialItem(scrapy.Item):
     # define the fields for your item here like:
     # name = scrapy.Field()
